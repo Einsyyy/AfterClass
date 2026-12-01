@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Returning a lost wallet is an act of?",
+    "choices": ["Dishonesty", "Integrity", "Revenge", "Pride"],
+    "answer": 1
+  },
+  {
+    "question": "Standing up to bullying shows?",
+    "choices": ["Courage", "Cowardice", "Apathy", "Greed"],
+    "answer": 0
+  },
+  {
+    "question": "Doing homework without being reminded shows?",
+    "choices": ["Dependence", "Responsibility", "Laziness", "Fear"],
+    "answer": 1
+  },
+  {
+    "question": "Accepting people who are different shows?",
+    "choices": ["Prejudice", "Tolerance", "Jealousy", "Anger"],
+    "answer": 1
+  },
+  {
+    "question": "Apologizing when you hurt someone shows?",
+    "choices": ["Pride", "Humility", "Denial", "Revenge"],
+    "answer": 1
+  },
+  {
+    "question": "Working well with classmates shows?",
+    "choices": ["Teamwork", "Isolation", "Selfishness", "Chaos"],
+    "answer": 0
+  },
+  {
+    "question": "Not spreading rumors shows?",
+    "choices": ["Gossip", "Respect for others", "Envy", "Fear"],
+    "answer": 1
+  },
+  {
+    "question": "Using time wisely for study shows?",
+    "choices": ["Discipline", "Waste", "Impulsiveness", "Apathy"],
+    "answer": 0
+  },
+  {
+    "question": "Giving credit to others' ideas shows?",
+    "choices": ["Fairness", "Theft", "Pride", "Envy"],
+    "answer": 0
+  },
+  {
+    "question": "Keeping secrets that are safe to keep shows?",
+    "choices": ["Betrayal", "Loyalty", "Gossip", "Fear"],
+    "answer": 1
+  }
+]

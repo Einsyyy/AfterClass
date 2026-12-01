@@ -1,0 +1,35 @@
+
+---
+description: AfterClass project-wide development rules
+alwaysApply: true
+---
+
+# AfterClass Development Rules
+
+## Project
+- This is an existing JavaFX + Maven application.
+- Preserve the current architecture and existing functionality.
+- Do not rewrite working systems unnecessarily.
+- Do not replace existing features with placeholders.
+
+## Before editing
+- Inspect only the files relevant to the requested task.
+- Check existing method signatures, imports, callbacks, and dependencies.
+- Identify which files actually need changes.
+- If an important dependency is unclear, ask before changing it.
+- Do not explore ZIP archives.
+
+## Editing
+- Make focused changes instead of rewriting entire files.
+- Preserve database operations, authentication, navigation, XP, rewards, purchases, inventory, and audio.
+- Reuse existing components and CSS classes.
+- Do not introduce new dependencies unless necessary.
+- Keep the burgundy, cream, beige, muted gold, and warm brown palette.
+- Never use #4B1723.
+- Keep the existing AfterClass visual identity.
+
+## Testing
+- Compile after a logical batch of changes.
+- Fix errors caused by your changes.
+- Do not delete project files or modify database schemas without approval.
+- Summarize changed files and any remaining issues.

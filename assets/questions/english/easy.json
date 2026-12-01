@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Which word is a noun?",
+    "choices": ["quickly", "happy", "school", "run"],
+    "answer": 2
+  },
+  {
+    "question": "Choose the correct article: ___ apple",
+    "choices": ["a", "an", "the", "no article"],
+    "answer": 1
+  },
+  {
+    "question": "Opposite of \"hot\"?",
+    "choices": ["warm", "cold", "coolish", "fire"],
+    "answer": 1
+  },
+  {
+    "question": "Plural of \"cat\"?",
+    "choices": ["cat", "cats", "cates", "caties"],
+    "answer": 1
+  },
+  {
+    "question": "Which is a verb?",
+    "choices": ["blue", "jump", "table", "soft"],
+    "answer": 1
+  },
+  {
+    "question": "A sentence ends with a?",
+    "choices": ["comma", "period", "hyphen", "dash only"],
+    "answer": 1
+  },
+  {
+    "question": "Synonym of \"big\"?",
+    "choices": ["tiny", "large", "thin", "slow"],
+    "answer": 1
+  },
+  {
+    "question": "Which word is an adjective?",
+    "choices": ["run", "happily", "bright", "and"],
+    "answer": 2
+  },
+  {
+    "question": "\"I\" is which part of speech?",
+    "choices": ["noun", "pronoun", "verb", "adverb"],
+    "answer": 1
+  },
+  {
+    "question": "Correct spelling?",
+    "choices": ["freind", "friend", "frend", "friand"],
+    "answer": 1
+  }
+]

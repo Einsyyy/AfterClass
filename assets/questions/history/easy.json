@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Who was the first President of the United States?",
+    "choices": ["Lincoln", "Washington", "Jefferson", "Adams"],
+    "answer": 1
+  },
+  {
+    "question": "In what year did World War II end?",
+    "choices": ["1918", "1939", "1945", "1963"],
+    "answer": 2
+  },
+  {
+    "question": "Ancient Egyptians built?",
+    "choices": ["Skyscrapers", "Pyramids", "Airplanes", "Computers"],
+    "answer": 1
+  },
+  {
+    "question": "The Titanic sank in?",
+    "choices": ["1900", "1912", "1920", "1945"],
+    "answer": 1
+  },
+  {
+    "question": "Who discovered America in 1492 (European)?",
+    "choices": ["Magellan", "Columbus", "Cook", "Marco Polo"],
+    "answer": 1
+  },
+  {
+    "question": "Rome's famous arena was the?",
+    "choices": ["Parthenon", "Colosseum", "Sphinx", "Acropolis"],
+    "answer": 1
+  },
+  {
+    "question": "World War I ended in?",
+    "choices": ["1914", "1918", "1939", "1945"],
+    "answer": 1
+  },
+  {
+    "question": "The Great Wall is in?",
+    "choices": ["Japan", "India", "China", "Korea"],
+    "answer": 2
+  },
+  {
+    "question": "Who was known as the Maid of Orleans?",
+    "choices": ["Cleopatra", "Joan of Arc", "Elizabeth I", "Marie Curie"],
+    "answer": 1
+  },
+  {
+    "question": "Independence Day in the USA is in which month?",
+    "choices": ["June", "July", "August", "September"],
+    "answer": 1
+  }
+]

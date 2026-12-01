@@ -1,0 +1,52 @@
+[
+  {
+    "question": "The Renaissance began in which country?",
+    "choices": ["England", "France", "Italy", "Spain"],
+    "answer": 2
+  },
+  {
+    "question": "Who wrote the Declaration of Independence draft?",
+    "choices": ["Washington", "Jefferson", "Franklin", "Madison"],
+    "answer": 1
+  },
+  {
+    "question": "The Cold War was mainly between?",
+    "choices": ["USA and UK", "USA and USSR", "France and Germany", "China and Japan"],
+    "answer": 1
+  },
+  {
+    "question": "Magna Carta was signed in?",
+    "choices": ["1066", "1215", "1492", "1776"],
+    "answer": 1
+  },
+  {
+    "question": "Who led India's independence movement with nonviolence?",
+    "choices": ["Nehru", "Gandhi", "Bose", "Tagore"],
+    "answer": 1
+  },
+  {
+    "question": "The Berlin Wall fell in?",
+    "choices": ["1961", "1975", "1989", "1999"],
+    "answer": 2
+  },
+  {
+    "question": "Ancient Greece's famous city-state of democracy?",
+    "choices": ["Sparta", "Athens", "Troy", "Thebes"],
+    "answer": 1
+  },
+  {
+    "question": "Who was Pharaoh famous for a nearly intact tomb?",
+    "choices": ["Ramses", "Tutankhamun", "Cleopatra", "Khufu"],
+    "answer": 1
+  },
+  {
+    "question": "Industrial Revolution began in?",
+    "choices": ["USA", "Britain", "Germany", "Russia"],
+    "answer": 1
+  },
+  {
+    "question": "Pearl Harbor was attacked in?",
+    "choices": ["1939", "1941", "1945", "1950"],
+    "answer": 1
+  }
+]

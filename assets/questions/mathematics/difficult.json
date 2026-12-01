@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the value of pi rounded to 2 decimals?",
+    "choices": ["3.12", "3.14", "3.16", "3.18"],
+    "answer": 1
+  },
+  {
+    "question": "Solve: 2x + 5 = 17. What is x?",
+    "choices": ["5", "6", "7", "8"],
+    "answer": 1
+  },
+  {
+    "question": "What is the next prime after 29?",
+    "choices": ["30", "31", "33", "35"],
+    "answer": 1
+  },
+  {
+    "question": "What is 5! (5 factorial)?",
+    "choices": ["60", "100", "120", "150"],
+    "answer": 2
+  },
+  {
+    "question": "Slope of the line through (0,0) and (4,8)?",
+    "choices": ["1", "2", "4", "8"],
+    "answer": 1
+  },
+  {
+    "question": "What is log10(1000)?",
+    "choices": ["2", "3", "4", "10"],
+    "answer": 1
+  },
+  {
+    "question": "How many degrees in a pentagon's interior angle sum?",
+    "choices": ["360", "540", "720", "900"],
+    "answer": 1
+  },
+  {
+    "question": "What is the median of 2, 5, 9, 11, 14?",
+    "choices": ["5", "9", "11", "14"],
+    "answer": 1
+  },
+  {
+    "question": "If a:b = 2:5 and a = 8, what is b?",
+    "choices": ["10", "16", "20", "40"],
+    "answer": 2
+  },
+  {
+    "question": "What is the cube root of 27?",
+    "choices": ["2", "3", "6", "9"],
+    "answer": 1
+  }
+]

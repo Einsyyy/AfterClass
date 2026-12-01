@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Choosing the harder right over the easier wrong shows?",
+    "choices": ["Convenience", "Moral courage", "Apathy", "Popularity"],
+    "answer": 1
+  },
+  {
+    "question": "Justice primarily means?",
+    "choices": ["Favoring friends", "Fair treatment for all", "Punishing everyone", "Winning debates"],
+    "answer": 1
+  },
+  {
+    "question": "Stewardship of the environment means?",
+    "choices": ["Wasting resources", "Caring for nature responsibly", "Ignoring pollution", "Owning everything"],
+    "answer": 1
+  },
+  {
+    "question": "Civic duty includes?",
+    "choices": ["Breaking laws", "Participating responsibly in community", "Avoiding all rules", "Only helping friends"],
+    "answer": 1
+  },
+  {
+    "question": "Integrity is best described as?",
+    "choices": ["Looking good in public", "Doing right even when unseen", "Winning arguments", "Following the crowd"],
+    "answer": 1
+  },
+  {
+    "question": "Forgiveness does NOT mean?",
+    "choices": ["Letting go of revenge", "Excusing repeated harm without boundaries", "Healing over time", "Choosing peace"],
+    "answer": 1
+  },
+  {
+    "question": "Equity differs from equality because equity?",
+    "choices": ["Ignores needs", "Gives same to all always", "Gives what each person needs to succeed", "Favors the rich"],
+    "answer": 2
+  },
+  {
+    "question": "A good digital citizen should?",
+    "choices": ["Share private info freely", "Respect others online", "Cyberbully jokes", "Ignore facts"],
+    "answer": 1
+  },
+  {
+    "question": "Accountability means?",
+    "choices": ["Blaming others", "Owning your actions and results", "Hiding mistakes", "Avoiding feedback"],
+    "answer": 1
+  },
+  {
+    "question": "Compassion in leadership means?",
+    "choices": ["Ignoring feelings", "Considering others' welfare in decisions", "Only seeking profit", "Avoiding hard choices"],
+    "answer": 1
+  }
+]

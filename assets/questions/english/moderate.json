@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Choose the correct spelling.",
+    "choices": ["recieve", "receive", "receve", "receeve"],
+    "answer": 1
+  },
+  {
+    "question": "Past tense of \"go\"?",
+    "choices": ["goed", "gone", "went", "going"],
+    "answer": 2
+  },
+  {
+    "question": "Which sentence is correct?",
+    "choices": ["She don't like tea.", "She doesn't like tea.", "She no like tea.", "She not likes tea."],
+    "answer": 1
+  },
+  {
+    "question": "A simile uses which words?",
+    "choices": ["and/or", "like/as", "but/yet", "to/from"],
+    "answer": 1
+  },
+  {
+    "question": "Antonym of \"generous\"?",
+    "choices": ["kind", "stingy", "happy", "brave"],
+    "answer": 1
+  },
+  {
+    "question": "Which is a compound word?",
+    "choices": ["sun", "flower", "sunflower", "sunny"],
+    "answer": 2
+  },
+  {
+    "question": "Subject of: \"The dogs bark loudly.\"",
+    "choices": ["bark", "loudly", "The dogs", "dogs bark"],
+    "answer": 2
+  },
+  {
+    "question": "Correct plural of \"child\"?",
+    "choices": ["childs", "children", "childes", "childrens"],
+    "answer": 1
+  },
+  {
+    "question": "Which word is an adverb?",
+    "choices": ["quick", "quickly", "quicker", "quickness"],
+    "answer": 1
+  },
+  {
+    "question": "\"Their\" is used for?",
+    "choices": ["location", "possession", "they are", "there is"],
+    "answer": 1
+  }
+]

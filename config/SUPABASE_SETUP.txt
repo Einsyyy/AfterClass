@@ -1,0 +1,40 @@
+AfterClass → Supabase setup
+===========================
+
+1. Create a free project at https://supabase.com
+
+2. In the dashboard, open Project Settings → API
+   - Copy Project URL
+   - Copy anon public key
+
+3. Open Connect (or Project Settings → Database)
+   - Choose Session pooler
+   - Copy the JDBC connection details (host, user, password)
+   - Database password is the one you set when creating the project
+     (reset it under Database Settings if you forgot)
+
+4. In this project folder:
+   copy  config\supabase.properties.example
+   to    config\supabase.properties
+
+5. Paste your values into config\supabase.properties:
+   supabase.url=...
+   supabase.anon.key=...
+   supabase.db.url=jdbc:postgresql://....pooler.supabase.com:5432/postgres
+   supabase.db.user=postgres.YOUR_PROJECT_REF
+   supabase.db.password=...
+
+6. (Optional) Run sql/supabase_schema.sql in the Supabase SQL Editor.
+   If you skip this, the app creates the tables on first successful login/register.
+
+7. Keep using config/mail.properties for Gmail verification codes.
+
+8. Run the app as usual (mvn exec:java). Accounts, points, outfits, and
+   campaign history now save to Supabase so other devices can use the same DB
+   once they also point at this project.
+
+Notes
+-----
+- Local MySQL / Workbench is no longer required for the app.
+- supabase.properties is gitignored — do not share your DB password.
+- Offline sync is not built yet; this step makes the online database Supabase.

@@ -1,0 +1,29 @@
+.shop-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.shop-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.shop-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 14;
+}
+
+.shop-scroll .scroll-bar:vertical .track {
+    -fx-background-color: #E4D3BC;
+    -fx-background-radius: 8;
+}
+
+.shop-scroll .scroll-bar:vertical .thumb {
+    -fx-background-color: #751C2B;
+    -fx-background-radius: 8;
+}
+
+.shop-scroll .scroll-bar .increment-button,
+.shop-scroll .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}

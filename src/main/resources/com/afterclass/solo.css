@@ -1,0 +1,394 @@
+/* SOLO MODE — quiz workspace (no character column) */
+
+.scene-hub-stage-solo {
+    -fx-padding: 8 24 18 24;
+    -fx-alignment: center;
+}
+
+.solo-panel-card {
+    -fx-padding: 20 22 18 22;
+}
+
+.solo-scroll,
+.solo-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.solo-page {
+    -fx-spacing: 18;
+    -fx-fill-width: true;
+}
+
+.solo-page-title {
+    -fx-text-fill: #3A2A22;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.solo-page-subtitle {
+    -fx-text-fill: #78685D;
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+}
+
+.solo-section {
+    -fx-spacing: 10;
+    -fx-padding: 14 16;
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14;
+    -fx-border-color: #E7D6BD;
+    -fx-border-radius: 14;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(58,42,34,0.08), 8, 0.1, 0, 2);
+}
+
+.solo-section-heading {
+    -fx-text-fill: #751C2B;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1px;
+}
+
+.solo-nav-card {
+    -fx-background-color: #751C2B;
+    -fx-background-radius: 16;
+    -fx-border-color: transparent;
+    -fx-border-radius: 16;
+    -fx-padding: 18 20;
+    -fx-cursor: hand;
+    -fx-alignment: center-left;
+    -fx-min-height: 110;
+    -fx-pref-height: 110;
+    -fx-max-width: infinity;
+    -fx-effect: dropshadow(gaussian, rgba(58,42,34,0.14), 10, 0.12, 0, 3);
+}
+
+.solo-nav-card:hover {
+    -fx-background-color: #8C2436;
+    -fx-translate-y: -2;
+    -fx-effect: dropshadow(gaussian, rgba(58,42,34,0.22), 14, 0.14, 0, 4);
+}
+
+.solo-nav-card-title {
+    -fx-text-fill: #F7F0E6;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.solo-nav-card-desc {
+    -fx-text-fill: #E7D6BD;
+    -fx-font-size: 12px;
+    -fx-wrap-text: true;
+}
+
+.solo-nav-icon {
+    -fx-min-width: 52;
+    -fx-pref-width: 52;
+    -fx-max-width: 52;
+    -fx-min-height: 52;
+    -fx-pref-height: 52;
+    -fx-max-height: 52;
+    -fx-background-color: rgba(247,240,230,0.2);
+    -fx-background-radius: 26;
+    -fx-alignment: center;
+    -fx-text-fill: #C6A15B;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.solo-quiz-list {
+    -fx-spacing: 10;
+    -fx-padding: 4 0;
+}
+
+.solo-quiz-row {
+    -fx-spacing: 12;
+    -fx-padding: 12 14;
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-color: #E7D6BD;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-alignment: center-left;
+    -fx-effect: dropshadow(gaussian, rgba(58,42,34,0.06), 6, 0.08, 0, 2);
+}
+
+.solo-quiz-row:hover {
+    -fx-border-color: #C6A15B;
+    -fx-background-color: #F7F0E6;
+}
+
+.solo-quiz-row-title {
+    -fx-text-fill: #3A2A22;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.solo-quiz-row-meta {
+    -fx-text-fill: #78685D;
+    -fx-font-size: 11px;
+}
+
+.solo-btn-play {
+    -fx-background-color: #751C2B;
+    -fx-text-fill: #F7F0E6;
+}
+.solo-btn-edit {
+    -fx-background-color: #E7D6BD;
+    -fx-text-fill: #751C2B;
+}
+.solo-btn-delete {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #751C2B;
+    -fx-border-color: #751C2B;
+    -fx-border-width: 1;
+}
+
+.solo-empty-state {
+    -fx-spacing: 12;
+    -fx-padding: 28 20;
+    -fx-alignment: center;
+    -fx-background-color: #E7D6BD;
+    -fx-background-radius: 14;
+    -fx-border-color: #C6A15B;
+    -fx-border-radius: 14;
+    -fx-border-width: 1;
+}
+
+.solo-empty-title {
+    -fx-text-fill: #751C2B;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.solo-empty-text {
+    -fx-text-fill: #3A2A22;
+    -fx-font-size: 13px;
+    -fx-text-alignment: center;
+    -fx-wrap-text: true;
+}
+
+.solo-create-columns {
+    -fx-spacing: 16;
+}
+
+.solo-editor-column {
+    -fx-spacing: 12;
+}
+
+.solo-question-list {
+    -fx-background-color: #F7F0E6;
+    -fx-background-radius: 10;
+    -fx-border-color: #E7D6BD;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+}
+
+.solo-question-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 8 10;
+}
+
+.solo-question-list .list-cell:filled:selected {
+    -fx-background-color: #751C2B;
+    -fx-text-fill: #F7F0E6;
+}
+
+.solo-choice-row {
+    -fx-spacing: 10;
+    -fx-alignment: center-left;
+}
+
+.solo-choice-letter {
+    -fx-text-fill: #751C2B;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-min-width: 24;
+}
+
+.solo-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E7D6BD;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.solo-footer {
+    -fx-spacing: 12;
+    -fx-padding: 12 0 4 0;
+    -fx-alignment: center;
+}
+
+.solo-status {
+    -fx-text-fill: #78685D;
+    -fx-font-size: 12px;
+    -fx-wrap-text: true;
+}
+
+.solo-back-link {
+    -fx-background-color: transparent;
+    -fx-text-fill: #751C2B;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+/* SOLO PLAY */
+.solo-play {
+    -fx-spacing: 14;
+    -fx-padding: 4 2 8 2;
+    -fx-fill-width: true;
+}
+
+.solo-play-header {
+    -fx-spacing: 8;
+}
+
+.solo-play-quiz-name {
+    -fx-text-fill: #3A2A22;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.solo-play-progress-text {
+    -fx-text-fill: #78685D;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.solo-play-progress-bar {
+    -fx-accent: #751C2B;
+    -fx-pref-height: 9;
+    -fx-min-height: 9;
+    -fx-max-height: 9;
+}
+.solo-play-progress-bar > .track {
+    -fx-background-color: #E7D6BD;
+    -fx-background-radius: 6;
+}
+.solo-play-progress-bar > .bar {
+    -fx-background-color: #751C2B;
+    -fx-background-radius: 6;
+    -fx-background-insets: 0;
+}
+
+.solo-play-helper {
+    -fx-text-fill: #78685D;
+    -fx-font-size: 12px;
+}
+
+.solo-play-question-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14;
+    -fx-border-color: #E7D6BD;
+    -fx-border-radius: 14;
+    -fx-border-width: 1;
+    -fx-padding: 16 18;
+    -fx-effect: dropshadow(gaussian, rgba(58,42,34,0.08), 8, 0.1, 0, 2);
+}
+
+.solo-play-question-text {
+    -fx-text-fill: #3A2A22;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+    -fx-alignment: center;
+    -fx-wrap-text: true;
+}
+
+.solo-play-question-image {
+    -fx-effect: dropshadow(gaussian, rgba(58,42,34,0.1), 6, 0.1, 0, 2);
+}
+
+.solo-play-choice-grid {
+    -fx-padding: 2 0 0 0;
+}
+
+.solo-play-choice {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #3A2A22;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+    -fx-border-color: #751C2B;
+    -fx-border-radius: 12;
+    -fx-border-width: 1.5;
+    -fx-padding: 12 14;
+    -fx-alignment: center;
+    -fx-content-display: top;
+    -fx-graphic-text-gap: 8;
+    -fx-cursor: hand;
+    -fx-wrap-text: true;
+    -fx-effect: dropshadow(gaussian, rgba(58,42,34,0.07), 6, 0.08, 0, 2);
+}
+
+.solo-play-choice:hover {
+    -fx-background-color: #F7F0E6;
+    -fx-border-color: #C6A15B;
+}
+
+.solo-play-choice-locked {
+    -fx-cursor: default;
+    -fx-opacity: 1;
+}
+
+.solo-play-choice-locked:hover {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #751C2B;
+}
+
+.solo-play-choice-selected {
+    -fx-background-color: #751C2B;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #C6A15B;
+    -fx-border-width: 2;
+}
+
+.solo-play-choice-selected:hover {
+    -fx-background-color: #751C2B;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #C6A15B;
+}
+
+.solo-play-choice:disabled {
+    -fx-opacity: 1;
+}
+
+.solo-play-footer {
+    -fx-padding: 8 0 0 0;
+    -fx-alignment: center-right;
+}
+
+.solo-play-feedback {
+    -fx-text-fill: #3A2A22;
+    -fx-font-size: 13px;
+    -fx-wrap-text: true;
+}
+
+.solo-play-feedback-correct {
+    -fx-text-fill: #2E6B3A;
+    -fx-font-weight: bold;
+}
+
+.solo-play-feedback-wrong {
+    -fx-text-fill: #751C2B;
+    -fx-font-weight: bold;
+}
+
+.solo-play-next-btn {
+    -fx-background-color: #751C2B;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 10 22;
+    -fx-cursor: hand;
+    -fx-min-width: 110;
+}
+
+.solo-play-next-btn:hover {
+    -fx-background-color: #8C2436;
+}
+
+.solo-play-next-btn:disabled {
+    -fx-opacity: 0.45;
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What planet is known as the Red Planet?",
+    "choices": ["Venus", "Mars", "Jupiter", "Mercury"],
+    "answer": 1
+  },
+  {
+    "question": "What do plants need for photosynthesis?",
+    "choices": ["Moonlight", "Sunlight", "Sand", "Plastic"],
+    "answer": 1
+  },
+  {
+    "question": "How many legs does an insect usually have?",
+    "choices": ["4", "6", "8", "10"],
+    "answer": 1
+  },
+  {
+    "question": "What is H2O commonly called?",
+    "choices": ["Salt", "Water", "Oxygen", "Sugar"],
+    "answer": 1
+  },
+  {
+    "question": "Which organ pumps blood?",
+    "choices": ["Lungs", "Liver", "Heart", "Stomach"],
+    "answer": 2
+  },
+  {
+    "question": "What gas do humans breathe in?",
+    "choices": ["Carbon dioxide", "Oxygen", "Nitrogen only", "Helium"],
+    "answer": 1
+  },
+  {
+    "question": "What force pulls objects toward Earth?",
+    "choices": ["Magnetism", "Gravity", "Friction", "Electricity"],
+    "answer": 1
+  },
+  {
+    "question": "Which sense organ do you use to see?",
+    "choices": ["Ears", "Nose", "Eyes", "Tongue"],
+    "answer": 2
+  },
+  {
+    "question": "Ice is water in which state?",
+    "choices": ["Gas", "Liquid", "Solid", "Plasma"],
+    "answer": 2
+  },
+  {
+    "question": "Which animal is a mammal?",
+    "choices": ["Shark", "Frog", "Dog", "Snake"],
+    "answer": 2
+  }
+]

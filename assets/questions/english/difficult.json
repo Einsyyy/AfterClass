@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Identify the figure of speech: \"Time is a thief.\"",
+    "choices": ["simile", "metaphor", "alliteration", "hyperbole"],
+    "answer": 1
+  },
+  {
+    "question": "Choose the correctly punctuated sentence.",
+    "choices": ["Its raining.", "It's raining.", "Its' raining.", "It raining."],
+    "answer": 1
+  },
+  {
+    "question": "Which is a complex sentence?",
+    "choices": ["I ran.", "I ran and jumped.", "I ran because I was late.", "Run!"],
+    "answer": 2
+  },
+  {
+    "question": "Synonym of \"benevolent\"?",
+    "choices": ["cruel", "kind", "angry", "lazy"],
+    "answer": 1
+  },
+  {
+    "question": "Passive form of \"She wrote a letter.\"?",
+    "choices": ["A letter wrote she.", "A letter was written by her.", "She was written a letter.", "A letter is write by her."],
+    "answer": 1
+  },
+  {
+    "question": "What is an oxymoron?",
+    "choices": ["Two opposite ideas together", "A long poem", "A verb tense", "A silent letter"],
+    "answer": 0
+  },
+  {
+    "question": "Correct: Neither of the boys ___ ready.",
+    "choices": ["are", "is", "be", "were"],
+    "answer": 1
+  },
+  {
+    "question": "Homophone of \"sea\"?",
+    "choices": ["see", "say", "sigh", "soy"],
+    "answer": 0
+  },
+  {
+    "question": "Which is alliteration?",
+    "choices": ["The sun smiled.", "Peter Piper picked peppers.", "As brave as a lion.", "Boom!"],
+    "answer": 1
+  },
+  {
+    "question": "Mood of: \"If I were rich, I would travel.\"",
+    "choices": ["indicative", "imperative", "subjunctive", "interrogative"],
+    "answer": 2
+  }
+]

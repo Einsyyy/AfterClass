@@ -1,0 +1,9 @@
+config/mail.properties
+config/db.properties
+config/supabase.properties
+
+# Java JDK
+oracleJdk-27/
+
+# Maven build files
+target/

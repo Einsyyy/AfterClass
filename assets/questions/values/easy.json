@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What does honesty mean?",
+    "choices": ["Telling the truth", "Winning every game", "Being loud", "Ignoring others"],
+    "answer": 0
+  },
+  {
+    "question": "Which action shows respect?",
+    "choices": ["Interrupting", "Listening politely", "Taking without asking", "Mocking mistakes"],
+    "answer": 1
+  },
+  {
+    "question": "Sharing your snacks with a friend shows?",
+    "choices": ["Greed", "Kindness", "Anger", "Fear"],
+    "answer": 1
+  },
+  {
+    "question": "Saying \"please\" and \"thank you\" shows?",
+    "choices": ["Pride", "Manners", "Laziness", "Jealousy"],
+    "answer": 1
+  },
+  {
+    "question": "Helping someone who fell shows?",
+    "choices": ["Care", "Rudeness", "Selfishness", "Hate"],
+    "answer": 0
+  },
+  {
+    "question": "Waiting for your turn is?",
+    "choices": ["Patience", "Cheating", "Ignoring rules", "Anger"],
+    "answer": 0
+  },
+  {
+    "question": "Admitting a mistake shows?",
+    "choices": ["Weakness only", "Responsibility", "Dishonesty", "Fear always"],
+    "answer": 1
+  },
+  {
+    "question": "Being fair in a game means?",
+    "choices": ["Cheating to win", "Following rules", "Blaming others", "Hiding scores"],
+    "answer": 1
+  },
+  {
+    "question": "Comforting a sad classmate shows?",
+    "choices": ["Empathy", "Envy", "Pride", "Greed"],
+    "answer": 0
+  },
+  {
+    "question": "Keeping a promise shows?",
+    "choices": ["Unreliability", "Trustworthiness", "Forgetfulness", "Fear"],
+    "answer": 1
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the powerhouse of the cell?",
+    "choices": ["Ribosome", "Mitochondria", "Golgi body", "Lysosome"],
+    "answer": 1
+  },
+  {
+    "question": "Speed of light in vacuum is about?",
+    "choices": ["3x10^5 m/s", "3x10^8 m/s", "3x10^10 m/s", "300 m/s"],
+    "answer": 1
+  },
+  {
+    "question": "Which particle has a negative charge?",
+    "choices": ["Proton", "Neutron", "Electron", "Nucleus"],
+    "answer": 2
+  },
+  {
+    "question": "Photosynthesis mainly occurs in which organelle?",
+    "choices": ["Mitochondria", "Chloroplast", "Nucleus", "Ribosome"],
+    "answer": 1
+  },
+  {
+    "question": "Atomic number of Carbon is?",
+    "choices": ["4", "6", "8", "12"],
+    "answer": 1
+  },
+  {
+    "question": "Newton's 3rd law says for every action there is?",
+    "choices": ["No reaction", "Equal opposite reaction", "Bigger reaction", "Friction"],
+    "answer": 1
+  },
+  {
+    "question": "DNA base that pairs with Adenine?",
+    "choices": ["Guanine", "Cytosine", "Thymine", "Uracil"],
+    "answer": 2
+  },
+  {
+    "question": "Unit of electrical resistance?",
+    "choices": ["Volt", "Ampere", "Ohm", "Watt"],
+    "answer": 2
+  },
+  {
+    "question": "Which planet has the most moons (commonly taught)?",
+    "choices": ["Earth", "Mars", "Jupiter", "Mercury"],
+    "answer": 2
+  },
+  {
+    "question": "What process do cells use to divide for growth?",
+    "choices": ["Meiosis", "Mitosis", "Fusion", "Osmosis"],
+    "answer": 1
+  }
+]

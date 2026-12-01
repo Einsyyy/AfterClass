@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Treaty that ended World War I?",
+    "choices": ["Versailles", "Tordesillas", "Paris 1783", "Ghent"],
+    "answer": 0
+  },
+  {
+    "question": "Year the Philippines declared independence from Spain?",
+    "choices": ["1521", "1898", "1946", "1965"],
+    "answer": 1
+  },
+  {
+    "question": "Who was the Byzantine emperor that codified Roman law?",
+    "choices": ["Constantine", "Justinian", "Augustus", "Nero"],
+    "answer": 1
+  },
+  {
+    "question": "The Meiji Restoration modernized?",
+    "choices": ["China", "Japan", "Korea", "Vietnam"],
+    "answer": 1
+  },
+  {
+    "question": "Battle of Waterloo year?",
+    "choices": ["1789", "1805", "1815", "1848"],
+    "answer": 2
+  },
+  {
+    "question": "Who founded the Mongol Empire?",
+    "choices": ["Kublai Khan", "Genghis Khan", "Attila", "Tamerlane"],
+    "answer": 1
+  },
+  {
+    "question": "The Silk Road mainly connected China with?",
+    "choices": ["Australia", "Europe/Middle East", "South America", "Antarctica"],
+    "answer": 1
+  },
+  {
+    "question": "First man on the Moon year?",
+    "choices": ["1957", "1961", "1969", "1975"],
+    "answer": 2
+  },
+  {
+    "question": "Congress of Vienna followed which wars?",
+    "choices": ["WWI", "Napoleonic Wars", "American Civil War", "Crimean War"],
+    "answer": 1
+  },
+  {
+    "question": "Hagia Sophia was built under?",
+    "choices": ["Justinian I", "Constantine XI", "Suleiman", "Charlemagne"],
+    "answer": 0
+  }
+]

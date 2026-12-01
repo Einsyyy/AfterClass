@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What gas do plants absorb from the air?",
+    "choices": ["Oxygen", "Nitrogen", "Carbon dioxide", "Helium"],
+    "answer": 2
+  },
+  {
+    "question": "What is the boiling point of water at sea level (°C)?",
+    "choices": ["50", "90", "100", "212"],
+    "answer": 2
+  },
+  {
+    "question": "Which planet is largest in our solar system?",
+    "choices": ["Earth", "Saturn", "Jupiter", "Neptune"],
+    "answer": 2
+  },
+  {
+    "question": "What cell part contains DNA?",
+    "choices": ["Ribosome", "Nucleus", "Cytoplasm", "Membrane"],
+    "answer": 1
+  },
+  {
+    "question": "What type of rock is formed from cooled magma?",
+    "choices": ["Sedimentary", "Metamorphic", "Igneous", "Fossil"],
+    "answer": 2
+  },
+  {
+    "question": "What blood cells help fight infection?",
+    "choices": ["Red", "White", "Platelets", "Plasma"],
+    "answer": 1
+  },
+  {
+    "question": "What is the chemical symbol for gold?",
+    "choices": ["Ag", "Au", "Fe", "Go"],
+    "answer": 1
+  },
+  {
+    "question": "Sound travels fastest through which?",
+    "choices": ["Air", "Water", "Vacuum", "Steel"],
+    "answer": 3
+  },
+  {
+    "question": "Which organelle makes energy (ATP)?",
+    "choices": ["Nucleus", "Mitochondria", "Vacuole", "Chloroplast"],
+    "answer": 1
+  },
+  {
+    "question": "What is the pH of a neutral substance?",
+    "choices": ["0", "1", "7", "14"],
+    "answer": 2
+  }
+]

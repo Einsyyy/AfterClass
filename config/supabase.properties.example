@@ -1,0 +1,14 @@
+# Copy this file to: config/supabase.properties
+# Then fill in values from your Supabase project dashboard.
+# Never commit supabase.properties (it has secrets).
+
+# Project Settings → API
+supabase.url=https://YOUR_PROJECT_REF.supabase.co
+supabase.anon.key=YOUR_ANON_PUBLIC_KEY
+
+# Connect → Session pooler → JDBC
+# Example shape (yours will differ):
+# jdbc:postgresql://aws-0-ap-southeast-1.pooler.supabase.com:5432/postgres
+supabase.db.url=jdbc:postgresql://YOUR_POOLER_HOST:5432/postgres
+supabase.db.user=postgres.YOUR_PROJECT_REF
+supabase.db.password=YOUR_DATABASE_PASSWORD
